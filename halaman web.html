@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MOKE SUMBA BIKIN NAGIH!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ff004c, #ff7b00);
+      color: #fff;  
+      min-height: 100vh;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: opacity 0.3s;
+    }
+
+    nav a:hover {
+      opacity: 0.7;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 60px;
+      gap: 40px;
+    }
+
+    .hero-text h2 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #fff;
+      color: #ff004c;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .hero-image {
+      text-align: center;
+    }
+
+    .hero-image img {
+      width: 320px;
+      max-width: 100%;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0); }
+    }
+
+    .features {
+      background: #fff;
+      color: #333;
+      padding: 70px 60px;
+    }
+
+    .features h3 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: #f9f9f9;
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .feature-card h4 {
+      margin-bottom: 15px;
+      color: #ff004c;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 80px 40px;
+      background: linear-gradient(135deg, #ff7b00, #ff004c);
+    }
+
+    .cta h3 {
+      font-size: 40px;
+      margin-bottom: 20px; 
+    }
+
+    .cta p {
+      font-size: 18px;
+      margin-bottom: 30px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.2);
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      header {
+        flex-direction: column;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>MOKEEEE SAYANGGG</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#promo">Promo</a>
+      <a href="#">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Segarnya Bikin Nagih<br>Setiap Tegukan</h2>
+      <p>MOKE premium dengan sensasi segar, rasa modern, dan gelembung yang bikin hari kamu makin semangat.</p>
+      <a href="#promo" class="btn">Beli Sekarang</a>
+    </div>
+    <div class="hero-image">
+      <img src="./gambar moke/3-1468261827-Moke-Tengleng.jpg">
+    </div>
+  </section>
+
+  <section class="features" id="fitur">
+    <h3>Kenapa PILIH MOKE ??</h3>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h4>Rasa Premium</h4>
+        <p>TIAP TEGUKAN PUNYA CERITA </p>
+      </div>
+      <div class="feature-card">
+        <h4>GELAS PERTAMA PEMBUKA CERITA</h4>
+        <p>Sensasi PANAS  yang lembut dan nyaman di tenggorokan.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Kemasan Stylish</h4>
+        <p>Desain modern, cocok untuk gaya hidup aktif dan kekinian.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Harga Terjangkau</h4>
+        <p>Kualitas premium dengan harga yang ramah di kantong.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="promo">
+    <h3>Promo Spesial Hari Ini!</h3>
+    <p>Dapatkan diskon 20% untuk pembelian pertama. Jangan sampai kehabisan!</p>
+    <a href="#" class="btn">Pesan Sekarang</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 MOKE PREMIUM. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
